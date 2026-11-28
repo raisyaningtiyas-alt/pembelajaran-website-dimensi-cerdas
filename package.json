@@ -1,0 +1,9 @@
+{
+  "name": "dimensi-cerdas",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "dependencies": {
+    "@netlify/database": "^2.0.3"
+  }
+}
